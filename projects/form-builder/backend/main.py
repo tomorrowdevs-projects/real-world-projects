@@ -1,27 +1,6 @@
-from flask import Flask
+from app import create_app
 
-app = Flask(__name__)
+app = create_app()
 
-
-app.route("/forms", method=["GET"])
-def get_forms():
-    pass
-
-app.route("/forms", method=["POST"])
-def create_form():
-    pass
-
-app.route("/forms/<int:id>", method=["GET"])
-def get_form(id):
-    pass
-
-app.route("/forms/<int:id>", method=["PUT"])
-def update_form(id):
-    pass
-
-app.route("/forms<int:id>", method=["DELETE"])
-def delete_form(id):
-    pass
-
-
-app.run()
+if __name__ == "__main__":
+    app.run()
